@@ -1,9 +1,87 @@
-<div id="loader" class="loader"><div class="loader-card"><img src="<%= settings.logoUrl %>" alt="<%= settings.siteName %>" style="height:56px;border-radius:10px"/><div class="spin"></div><p>Memuat prediksi…</p></div></div>
-<%- include('../partials/topbar') %>
-<%- include('../partials/ticker') %>
-<%- include('../partials/slider') %>
-<%- include('../partials/auth-buttons') %>
-<section class="hero"><div class="container"><h1>Prediksi Skor</h1><p id="dateLine" class="date"></p></div></section>
-<main class="container" id="content"></main>
-<%- include('../partials/footer') %>
-<%- include('../partials/quick-menu') %>
+<div id="loader" class="loader loader--luxury">
+  <div class="loader-card loader-card--luxury">
+    <div class="loader-glow"></div>
+    <div class="loader-brand">
+      <img
+        src="<%= settings.logoUrl %>"
+        alt="<%= settings.siteName %>"
+        class="loader-logo"
+      />
+      <div class="loader-brand-text">
+        <strong><%= settings.siteName %></strong>
+        <span>Premium Prediction Center</span>
+      </div>
+    </div>
+
+    <div class="loader-spinner-wrap">
+      <div class="spin spin--gold"></div>
+    </div>
+
+    <p class="loader-text">Memuat prediksi premium...</p>
+    <small class="loader-subtext">Mohon tunggu sebentar</small>
+  </div>
+</div>
+
+<div class="page-shell home-shell">
+  <%- include('../partials/topbar') %>
+
+  <section class="hero-banner hero-banner--premium">
+    <div class="hero-banner__overlay"></div>
+    <div class="container">
+      <div class="hero-banner__inner">
+        <div class="hero-banner__content">
+          <div class="hero-badge">
+            <span>Prediksi Premium</span>
+          </div>
+
+          <h1 class="hero-title">
+            Prediksi Skor
+            <span>Bandar Toto</span>
+          </h1>
+
+          <p class="hero-subtitle">
+            Analisa pertandingan, live update, dan prediksi harian dengan tampilan
+            eksklusif yang lebih rapi dan nyaman diakses.
+          </p>
+
+          <div class="hero-meta">
+            <p id="dateLine" class="date hero-date"></p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-stack">
+    <div class="container section-stack__inner">
+      <div class="premium-card premium-card--ticker">
+        <%- include('../partials/ticker') %>
+      </div>
+
+      <div class="premium-card premium-card--slider">
+        <%- include('../partials/slider') %>
+      </div>
+
+      <div class="premium-card premium-card--actions">
+        <%- include('../partials/auth-buttons') %>
+      </div>
+    </div>
+  </section>
+
+  <section class="content-section content-section--premium">
+    <div class="container">
+      <div class="section-heading">
+        <span class="section-heading__kicker">Today Match Prediction</span>
+        <h2 class="section-heading__title">Analisa Pertandingan Hari Ini</h2>
+        <p class="section-heading__desc">
+          Prediksi skor disusun otomatis berdasarkan data pertandingan yang tersedia.
+        </p>
+      </div>
+
+      <main id="content" class="prediction-content"></main>
+    </div>
+  </section>
+
+  <%- include('../partials/footer') %>
+  <%- include('../partials/quick-menu') %>
+</div>
